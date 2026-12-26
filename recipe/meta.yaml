@@ -3,7 +3,7 @@
 
 package:
   name: r-virtualspecies
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 1b8712bf2a7cc73e57a940c370561829edef385626acf6d3e5434b2205389828
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
